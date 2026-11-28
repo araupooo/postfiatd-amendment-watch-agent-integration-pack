@@ -1,0 +1,198 @@
+{
+  "agent_alerts": [
+    {
+      "alert_id": 1,
+      "level": "INFO"
+    },
+    {
+      "alert_id": 2,
+      "level": "WATCH"
+    }
+  ],
+  "alerts_jsonl_sha256": "bf8e9c4569ab444923b06fa4c3812d6a03860d451d0fdce73024e6ac258faf8e",
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "vote-up-run2",
+  "outcome": {
+    "assertions": [
+      "WATCH alert observed (alert_id 2)",
+      "final vetoed=false, enabled=false"
+    ],
+    "final_feature_state": {
+      "enabled": false,
+      "name": "PF_ValidatorVoteTracking",
+      "supported": true,
+      "vetoed": false
+    },
+    "genesis_hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+    "genesis_seq": 2,
+    "majority_close_time": null,
+    "outcome": "PASS",
+    "veto_ledger_seq": null,
+    "watch_alert_id": 2
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "run": 2,
+  "scenario": "vote-up",
+  "steps": [
+    {
+      "data": {
+        "fresh": true,
+        "validated_hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+        "validated_seq": 2
+      },
+      "name": "node_started",
+      "t": 13.9
+    },
+    {
+      "data": {
+        "validated_hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+        "validated_seq": 2
+      },
+      "name": "genesis",
+      "t": 13.9
+    },
+    {
+      "data": {
+        "feature_id": "213D9785EF1C34BC0F99BF190299B814AE0563E047DC457C9CB53B6FC02D4B70",
+        "state": {
+          "enabled": false,
+          "name": "PF_ValidatorVoteTracking",
+          "supported": true,
+          "vetoed": true
+        }
+      },
+      "name": "subject_initial",
+      "t": 13.9
+    },
+    {
+      "data": {
+        "alert_log": "drills/vote-up-run2/alerts.jsonl",
+        "command": [
+          "/usr/bin/python3",
+          "/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/pack/scripts/harness/agent.py",
+          "--rpc-port",
+          "5005",
+          "--subject",
+          "PF_ValidatorVoteTracking",
+          "--hold-seconds",
+          "900",
+          "--poll-seconds",
+          "5",
+          "--alert-log",
+          "drills/vote-up-run2/alerts.jsonl",
+          "--state-file",
+          "/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/lab/vote-up-run2-agent-state.json",
+          "--act-threshold-seconds",
+          "300",
+          "--run-seconds",
+          "600"
+        ],
+        "note": "the agent only emits the veto command; this runner executes it",
+        "pid": 19719,
+        "state_file": "/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/lab/vote-up-run2-agent-state.json"
+      },
+      "name": "agent_started",
+      "t": 13.9
+    },
+    {
+      "data": {
+        "feature_state": {
+          "enabled": false,
+          "name": "PF_ValidatorVoteTracking",
+          "supported": true,
+          "vetoed": false
+        },
+        "subject": "PF_ValidatorVoteTracking"
+      },
+      "name": "vote_up",
+      "t": 20.9
+    },
+    {
+      "data": {
+        "alert": {
+          "alert_id": 2,
+          "amendments_object": {
+            "index": "7DB0788C020F02780A673DC74757F23823FA3014C1866E72CC4CD8B226CD6EF4",
+            "ledger_hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+            "ledger_index": 2,
+            "majority_entry": null,
+            "subject_enabled_in_ledger": false
+          },
+          "evidence": {
+            "amendments_object": {
+              "index": "7db0788c020f02780a673dc74757f23823fa3014c1866e72cc4cd8b226cd6ef4",
+              "majority_entry": null,
+              "subject_enabled_in_ledger": false
+            },
+            "feature_rpc": {
+              "enabled": false,
+              "majority_close_time_ripple": null,
+              "subject": "PF_ValidatorVoteTracking",
+              "subject_id": "213D9785EF1C34BC0F99BF190299B814AE0563E047DC457C9CB53B6FC02D4B70",
+              "supported": true,
+              "threshold": null,
+              "validations": null,
+              "vetoed": false,
+              "vote_count": null
+            },
+            "server_info": {
+              "amendment_blocked": null,
+              "validated_ledger_hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+              "validated_ledger_seq": 2,
+              "warnings": null
+            }
+          },
+          "feature_state": {
+            "enabled": false,
+            "name": "PF_ValidatorVoteTracking",
+            "supported": true,
+            "vetoed": false
+          },
+          "level": "WATCH",
+          "message": "vote-up observed: subject vetoed=false, no majority recorded yet",
+          "server_info_warnings": null,
+          "subject": "PF_ValidatorVoteTracking",
+          "timestamp_iso": "2026-11-28T15:14:55+00:00",
+          "timestamp_unix": 1795878895,
+          "transition": "IDLE -> VOTE_UP",
+          "type": "alert",
+          "validated_ledger": {
+            "hash": "080403712CCAD1514BD5D701959785B9ECCA24614544354256CE4A0D33BFCCD8",
+            "seq": 2
+          }
+        }
+      },
+      "name": "watch_alert",
+      "t": 24.9
+    },
+    {
+      "data": {
+        "feature_state": {
+          "enabled": false,
+          "name": "PF_ValidatorVoteTracking",
+          "supported": true,
+          "vetoed": false
+        }
+      },
+      "name": "final_feature_state",
+      "t": 25.0
+    },
+    {
+      "data": {
+        "exit_code": 0
+      },
+      "name": "agent_stopped",
+      "t": 25.3
+    },
+    {
+      "data": {
+        "exit_code": 0
+      },
+      "name": "node_stopped",
+      "t": 26.0
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 26.0
+}

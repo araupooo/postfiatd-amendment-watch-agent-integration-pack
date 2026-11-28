@@ -1,0 +1,1 @@
+amendment-watch agent: subject=PF_ValidatorVoteTracking rpc_port=5005 hold=900s poll=5.0s act_threshold=300s alert_log=drills/vote-up-run2/alerts.jsonl state_file=/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/lab/vote-up-run2-agent-state.json
