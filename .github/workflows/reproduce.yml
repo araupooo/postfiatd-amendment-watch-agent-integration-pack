@@ -1,0 +1,23 @@
+name: Fresh-clone reproduction check
+
+# Runs the pack's deterministic fresh-clone reproduction from the pack
+# alone: unit tests + threshold model + digest verify. No network, no
+# postfiatd clone, no Conan, no package manager. Attests the committed
+# byte-comparison independently of the author's machine. Live drills
+# are NOT part of CI; their records live in drills/ and are verified
+# by re-running scripts/run_agent_drills.sh against the reference build.
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check python3 and sha256sum
+        run: |
+          python3 --version
+          sha256sum --version | head -1
+      - name: Fresh-clone reproduction
+        run: sh scripts/clean_reproduce.sh
