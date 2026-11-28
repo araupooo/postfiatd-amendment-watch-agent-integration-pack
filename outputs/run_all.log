@@ -1,0 +1,119 @@
+postfiatd amendment-watch agent harness
+run started (UTC): 2026-11-28T17:34:40Z
+python: Python 3.12.3
+pack root: /home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/pack
+=== unit tests (scripts/harness/test_agent.py) ===
+test_act_emitted_once_per_majority (scripts.harness.test_agent.TestActThresholdBoundary.test_act_emitted_once_per_majority) ... ok
+test_remaining_equals_threshold_emits_act (scripts.harness.test_agent.TestActThresholdBoundary.test_remaining_equals_threshold_emits_act) ... ok
+test_remaining_threshold_plus_one_warn_only (scripts.harness.test_agent.TestActThresholdBoundary.test_remaining_threshold_plus_one_warn_only) ... ok
+test_cleared_after_veto (scripts.harness.test_agent.TestClearedDetection.test_cleared_after_veto) ... ok
+test_majority_from_amendments_object_only (scripts.harness.test_agent.TestMajorityDetection.test_majority_from_amendments_object_only) ... ok
+test_warn_with_expected_activation (scripts.harness.test_agent.TestMajorityDetection.test_warn_with_expected_activation) ... ok
+test_malformed_and_down_replies_do_not_crash (scripts.harness.test_agent.TestMalformedReplies.test_malformed_and_down_replies_do_not_crash) ... ok
+test_every_poll_writes_summary_line (scripts.harness.test_agent.TestPollSummaryLines.test_every_poll_writes_summary_line) ... ok
+test_resume_does_not_reemit_and_continues_ids (scripts.harness.test_agent.TestStateFileResume.test_resume_does_not_reemit_and_continues_ids) ... ok
+test_state_file_written_after_each_poll (scripts.harness.test_agent.TestStateFileResume.test_state_file_written_after_each_poll) ... ok
+test_act_verdict_too_late_when_hold_expired (scripts.harness.test_agent.TestTooLate.test_act_verdict_too_late_when_hold_expired) ... ok
+test_too_late_when_enabled_after_majority (scripts.harness.test_agent.TestTooLate.test_too_late_when_enabled_after_majority) ... ok
+test_baseline_then_watch_on_vote_up (scripts.harness.test_agent.TestVoteUpDetection.test_baseline_then_watch_on_vote_up) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.026s
+
+OK
+=== threshold model ===
+threshold model written to /home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/pack/outputs/threshold_model.json
+=== output digests (full SHA-256) ===
+9bf4c4f764adfc344ffb362c947db31a72ad9b0ac784a7c2cff6a06ed12ac55b  outputs/threshold_model.json
+=== digest check ===
+./.github/workflows/reproduce.yml: OK
+./PINNED-SOURCES.md: OK
+./README.md: OK
+./docs/claim-evidence-index.md: OK
+./docs/methodology.md: OK
+./docs/runbook-agent.md: OK
+./drills/gen-seeds/record.json: OK
+./drills/gen-seeds/rpc.log: OK
+./drills/majority-run1/agent-stdout.log: OK
+./drills/majority-run1/alerts.jsonl: OK
+./drills/majority-run1/record.json: OK
+./drills/majority-run1/rpc.log: OK
+./drills/majority-run2/agent-stdout.log: OK
+./drills/majority-run2/alerts.jsonl: OK
+./drills/majority-run2/record.json: OK
+./drills/majority-run2/rpc.log: OK
+./drills/veto-in-time-run1/agent-stdout.log: OK
+./drills/veto-in-time-run1/alerts.jsonl: OK
+./drills/veto-in-time-run1/record.json: OK
+./drills/veto-in-time-run1/rpc.log: OK
+./drills/veto-in-time-run2/agent-stdout.log: OK
+./drills/veto-in-time-run2/alerts.jsonl: OK
+./drills/veto-in-time-run2/record.json: OK
+./drills/veto-in-time-run2/rpc.log: OK
+./drills/veto-too-late-run1/agent-stdout.log: OK
+./drills/veto-too-late-run1/alerts.jsonl: OK
+./drills/veto-too-late-run1/record.json: OK
+./drills/veto-too-late-run1/rpc.log: OK
+./drills/veto-too-late-run2/agent-stdout.log: OK
+./drills/veto-too-late-run2/alerts.jsonl: OK
+./drills/veto-too-late-run2/record.json: OK
+./drills/veto-too-late-run2/rpc.log: OK
+./drills/vote-up-run1/agent-stdout.log: OK
+./drills/vote-up-run1/alerts.jsonl: OK
+./drills/vote-up-run1/record.json: OK
+./drills/vote-up-run1/rpc.log: OK
+./drills/vote-up-run2/agent-stdout.log: OK
+./drills/vote-up-run2/alerts.jsonl: OK
+./drills/vote-up-run2/record.json: OK
+./drills/vote-up-run2/rpc.log: OK
+./evidence/pinned-sources/include/xrpl/basics/chrono.h: OK
+./evidence/pinned-sources/include/xrpl/protocol/ErrorCodes.h: OK
+./evidence/pinned-sources/include/xrpl/protocol/SystemParameters.h: OK
+./evidence/pinned-sources/include/xrpl/protocol/detail/features.macro: OK
+./evidence/pinned-sources/include/xrpl/protocol/detail/ledger_entries.macro: OK
+./evidence/pinned-sources/include/xrpl/protocol/detail/sfields.macro: OK
+./evidence/pinned-sources/include/xrpl/protocol/jss.h: OK
+./evidence/pinned-sources/src/libxrpl/ledger/ReadView.cpp: OK
+./evidence/pinned-sources/src/libxrpl/ledger/View.cpp: OK
+./evidence/pinned-sources/src/libxrpl/protocol/Feature.cpp: OK
+./evidence/pinned-sources/src/libxrpl/protocol/Indexes.cpp: OK
+./evidence/pinned-sources/src/libxrpl/protocol/InnerObjectFormats.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/consensus/RCLConsensus.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/consensus/RCLValidations.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/ledger/Ledger.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/ledger/Ledger.h: OK
+./evidence/pinned-sources/src/xrpld/app/ledger/detail/LedgerMaster.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/misc/AmendmentTable.h: OK
+./evidence/pinned-sources/src/xrpld/app/misc/NetworkOPs.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/misc/ValidatorList.h: OK
+./evidence/pinned-sources/src/xrpld/app/misc/ValidatorVoteTracker.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/misc/ValidatorVoteTracker.h: OK
+./evidence/pinned-sources/src/xrpld/app/misc/detail/AmendmentTable.cpp: OK
+./evidence/pinned-sources/src/xrpld/app/tx/detail/Change.cpp: OK
+./evidence/pinned-sources/src/xrpld/core/Config.h: OK
+./evidence/pinned-sources/src/xrpld/core/detail/Config.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/detail/Handler.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/handlers/Feature1.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/handlers/LedgerEntry.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/handlers/ServerInfo.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/handlers/Subscribe.cpp: OK
+./evidence/pinned-sources/src/xrpld/rpc/handlers/ValidatorVotes.cpp: OK
+./evidence/pinned-tree-manifest.json: OK
+./evidence/pinned-tree-paths.txt: OK
+./outputs/threshold_model.json: OK
+./post.md: OK
+./post.pdf: OK
+./scripts/__init__.py: OK
+./scripts/clean_reproduce.sh: OK
+./scripts/harness/__init__.py: OK
+./scripts/harness/agent.py: OK
+./scripts/harness/agent_drills.py: OK
+./scripts/harness/lab.py: OK
+./scripts/harness/md_to_pdf.py: OK
+./scripts/harness/test_agent.py: OK
+./scripts/harness/threshold_model.py: OK
+./scripts/run_agent_drills.sh: OK
+./scripts/run_all.sh: OK
+./scripts/verify_digests.sh: OK
+=== harness complete ===
+run finished (UTC): 2026-11-28T17:34:40Z
