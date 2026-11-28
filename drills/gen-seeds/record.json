@@ -1,0 +1,37 @@
+{
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "gen-seeds",
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "steps": [
+    {
+      "data": {
+        "count": 3,
+        "seeds": [
+          {
+            "validation_public_key": "n94Lih7xQH2R5SfTs7hGYA2baADJkE4HMkQKRaoqtJE19cCtKkAf",
+            "validation_secret_key": null,
+            "validation_seed": "ssse7q1rrn7HFCJtTDwQzVB8B2c6k"
+          },
+          {
+            "validation_public_key": "n9MQizarES8eKEktuVSBLBZKF5e84jAxR6JsJkubUSWjP1TKetDV",
+            "validation_secret_key": null,
+            "validation_seed": "shbAv9gK82RQLjufiNEynbrgxWnQY"
+          },
+          {
+            "validation_public_key": "n9My9akWYhADBQUNv9rqB2jodt2cosMBz1HYZgfqGLr6hYH2Vu5h",
+            "validation_secret_key": null,
+            "validation_seed": "spmP6ZK1PDF1VjkSFT5AgoQjD9C9U"
+          }
+        ],
+        "seeds_path": "/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-9e647801/lab/seeds.json",
+        "source": "prior pack gen-seeds record (verbatim reuse; no new keys generated)",
+        "source_record": "/home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-617d6951/pack/drills/gen-seeds/record.json"
+      },
+      "name": "seeds_reused",
+      "t": 14.1
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 14.1
+}
