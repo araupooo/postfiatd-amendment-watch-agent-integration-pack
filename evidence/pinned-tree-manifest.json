@@ -1,0 +1,297 @@
+{
+  "api_unverified": 2,
+  "api_verified": 30,
+  "files": [
+    {
+      "api_blob_size": 3730,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "2ed1a960470cc4a35336424d189cd4de99569b0d",
+      "path": "include/xrpl/basics/chrono.h",
+      "sha256": "d73a75586736758075150cf8ae84e6046e8a1140f5dd7348af925906b7bfb8b8",
+      "size": 3730
+    },
+    {
+      "api_blob_size": 10095,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "5da3ad0b3337431b52a7723f852dadf8eef560bf",
+      "path": "include/xrpl/protocol/ErrorCodes.h",
+      "sha256": "4bd02bab80e50e13a6c36415000a36d807324efba386eadf7563ae38a67c897b",
+      "size": 10095
+    },
+    {
+      "api_blob_size": 3242,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "48202928205df69ede2398618420d5585d82b3c4",
+      "path": "include/xrpl/protocol/SystemParameters.h",
+      "sha256": "1ddb7af3e76708103ed5a43320fbeceeaa9b95ed06a436020790a12c55226fcc",
+      "size": 3242
+    },
+    {
+      "api_blob_size": 10479,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "a88ebd1a492b9b5d658bde9c5f2835094536b244",
+      "path": "include/xrpl/protocol/detail/features.macro",
+      "sha256": "c564926fa081d8ef09f65976f66f8e712cecf58ee1c68e0abf58345eea00e772",
+      "size": 10479
+    },
+    {
+      "api_blob_size": 24140,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "ba9a2e6d0ed19113b580f8a603d7f6082f65269f",
+      "path": "include/xrpl/protocol/detail/ledger_entries.macro",
+      "sha256": "26fd13beaaed3b071671dd21c5350fdc8655c18282c4e1cb8ba2daf210fcc53b",
+      "size": 24140
+    },
+    {
+      "api_blob_size": 23119,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "e6797d24f5229a28077360e7949713a6368f7e60",
+      "path": "include/xrpl/protocol/detail/sfields.macro",
+      "sha256": "eaf93c4dcc56d86e58be51d1acab71c90e3f64fc4bc79806882a5458d62c20e3",
+      "size": 23119
+    },
+    {
+      "api_blob_size": 38273,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "de1e0d0fe1b7a21d97082ed86afb8221df11ee00",
+      "path": "include/xrpl/protocol/jss.h",
+      "sha256": "e38a741a78772a6c0d65dd3e41885433c5a0965faad94c09c90bbb4d57ca698b",
+      "size": 38273
+    },
+    {
+      "api_blob_size": 2471,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "449a5a9cec8d37d9aef8ea7bc4e1e96a659ccf47",
+      "path": "src/libxrpl/ledger/ReadView.cpp",
+      "sha256": "5ff836957787718007ecb643ee08bd9b552aeaebd179853a79236293380bb17b",
+      "size": 2471
+    },
+    {
+      "api_blob_size": 123511,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "2a1cb0cab5cb95a643ff1d0322192868b0aeb55f",
+      "path": "src/libxrpl/ledger/View.cpp",
+      "sha256": "a2457d6e70129bf87e9b4fc27b96ba121302d3954609a9de7c496b22fe415b70",
+      "size": 123511
+    },
+    {
+      "api_blob_size": 14194,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "eeeee1c185729232c5c5199c349465eb9f5f28ed",
+      "path": "src/libxrpl/protocol/Feature.cpp",
+      "sha256": "01adccf826614b489c1db5b091623c44f4981b4f94a6d404c108522d4bf54b7c",
+      "size": 14194
+    },
+    {
+      "api_blob_size": 16441,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "ac37129bdb792072503bd1b1fe5b86e7693e3071",
+      "path": "src/libxrpl/protocol/Indexes.cpp",
+      "sha256": "d47d6908a488111b3fc0009ebfa5d11cec958526b76141b2866b9c35f3b4f8cf",
+      "size": 16441
+    },
+    {
+      "api_blob_size": 6350,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "ebb6646f65b93292b618485b20f22091dc239a62",
+      "path": "src/libxrpl/protocol/InnerObjectFormats.cpp",
+      "sha256": "9d508c110a2078813d86b216fe4152ed49675555042b633bf0fab733ea5e4b9e",
+      "size": 6350
+    },
+    {
+      "api_blob_size": 37567,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "457555cc1c83cb617a6838e0099fc93e1d715b49",
+      "path": "src/xrpld/app/consensus/RCLConsensus.cpp",
+      "sha256": "72716393a820832d7fd6f6084f4ac9534fdc7ccf09c10f5aa8d2f129828a0cee",
+      "size": 37567
+    },
+    {
+      "api_blob_size": 9726,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "669d69957da77a68bb5ace92a5e0ff789572be85",
+      "path": "src/xrpld/app/consensus/RCLValidations.cpp",
+      "sha256": "cf96cc049a4050d61926c57af4e5021845ee0e0553ff25daf66354f800ccbd32",
+      "size": 9726
+    },
+    {
+      "api_blob_size": 33022,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "26552704258627756361a07e0c85a260ed229321",
+      "path": "src/xrpld/app/ledger/Ledger.cpp",
+      "sha256": "8c56833ab46470050f355c06efec642ed4054209ffcb63084aca9da734f82516",
+      "size": 33022
+    },
+    {
+      "api_blob_size": null,
+      "api_match": false,
+      "api_note": "GitHub API rate-limited at research time; local-checkout citation only",
+      "blob_sha1": "552f59ff19c171d8e216b2761cc0a4e8f928f1dd",
+      "path": "src/xrpld/app/ledger/Ledger.h",
+      "sha256": "a774ae8608fab05260de0154918f34e65da6cef094f656c58f2fa1202bd89786",
+      "size": 12026
+    },
+    {
+      "api_blob_size": 70382,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "67826c253286c69622334382ac89db711c7a60d2",
+      "path": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "sha256": "eff20a953d6b6fafe7ca44a2999a4c90c5ef62eea82e43baed8ba3e959da5ef1",
+      "size": 70382
+    },
+    {
+      "api_blob_size": 6822,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "deb0386236cd5ed0ee210d8aeae50f582cd7b586",
+      "path": "src/xrpld/app/misc/AmendmentTable.h",
+      "sha256": "d894f30165ac115c5e3f5855ca9901ca01c8869fcf173ea455e7af9c0cd76260",
+      "size": 6822
+    },
+    {
+      "api_blob_size": 158487,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "57331a855843f0a528289fb3a96f3251926a3aa5",
+      "path": "src/xrpld/app/misc/NetworkOPs.cpp",
+      "sha256": "00d9166875577d5e620b3954ec107b0ba81b3884f180463fbcff169a2304991d",
+      "size": 158487
+    },
+    {
+      "api_blob_size": null,
+      "api_match": false,
+      "api_note": "GitHub API rate-limited at research time; local-checkout citation only",
+      "blob_sha1": "b610dd81dc479895973ed48756e1803f93b3c95c",
+      "path": "src/xrpld/app/misc/ValidatorList.h",
+      "sha256": "574b96520e38999a3a3ecd9d326a39ad02f0a1511a72f95a7f86fc34e46f1496",
+      "size": 30156
+    },
+    {
+      "api_blob_size": 5752,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "dc415e010348b0d1404e374cacb2797113c80cc9",
+      "path": "src/xrpld/app/misc/ValidatorVoteTracker.cpp",
+      "sha256": "a5d5b81928bf992ea3e7530c05a1552184e55989f7d47ec847a7eb3de1626e80",
+      "size": 5752
+    },
+    {
+      "api_blob_size": 2555,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "a37e8f93d670bca1fec7e9edb96d3180b1496cce",
+      "path": "src/xrpld/app/misc/ValidatorVoteTracker.h",
+      "sha256": "95734e7ae9f1ed411df3f2821c112f625cc4d63a752a46e25f86adea60ff8c5c",
+      "size": 2555
+    },
+    {
+      "api_blob_size": 34890,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "b13e40c3aed1ec8dbd9ec68a464caa5f512f113f",
+      "path": "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+      "sha256": "17442288c19bbf1cf0da1a85e596e3add6218757ec91a22f353cd03e2edbaf33",
+      "size": 34890
+    },
+    {
+      "api_blob_size": 25990,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "9079934b0434c4a43e3979e0d257b29962d1c132",
+      "path": "src/xrpld/app/tx/detail/Change.cpp",
+      "sha256": "0adcc813ae9cf1d915d77e45b5e2c7e8f780b44a2daea91ef3a06f87706a0150",
+      "size": 25990
+    },
+    {
+      "api_blob_size": 13386,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "06cd0d24d8630d55affbbbf76ddcf766863659fc",
+      "path": "src/xrpld/core/Config.h",
+      "sha256": "e7a18a4739593f507074e0e4de808b471e6f255bd2d0e71551558bb25b1e2498",
+      "size": 13386
+    },
+    {
+      "api_blob_size": 43477,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "19b33b251ab2aeacee5aede6d8746aba6dea4ee6",
+      "path": "src/xrpld/core/detail/Config.cpp",
+      "sha256": "95c64fef64dd41bd505f7e1536cf03c4dfe733238a201d021109e079ca7cd639",
+      "size": 43477
+    },
+    {
+      "api_blob_size": 12056,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "d0f4f5d95c6091cceacaad56d1e4522291992945",
+      "path": "src/xrpld/rpc/detail/Handler.cpp",
+      "sha256": "fa498f7b2af8e346b89d21edd6b82298174b4faab1c54fb47d2b95214d8b38fb",
+      "size": 12056
+    },
+    {
+      "api_blob_size": 3271,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "b2c8098ad1395f98af0333c0472d3832338c9c22",
+      "path": "src/xrpld/rpc/handlers/Feature1.cpp",
+      "sha256": "cade4cfd3b540a424fe51b9e6a5b05ff3619d0e17374f9001b602d510be8197a",
+      "size": 3271
+    },
+    {
+      "api_blob_size": 27977,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "b1c20186fa28fc10d8bd3bfa314372deccc255e2",
+      "path": "src/xrpld/rpc/handlers/LedgerEntry.cpp",
+      "sha256": "d409e53c1f096b0038338003aadc94a4c9034c902472ccf703972e5a28e483f9",
+      "size": 27977
+    },
+    {
+      "api_blob_size": 9614,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "eac7f2021fd0f434a5a598ffd3096008934ed96e",
+      "path": "src/xrpld/rpc/handlers/ServerInfo.cpp",
+      "sha256": "25e33d756edaf452c2f1b5167a6ebe57dead5a6ea57b5e2db966131e4bc4ced7",
+      "size": 9614
+    },
+    {
+      "api_blob_size": 14068,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "cbb3f52470f05ee69e291ac7544b64cc1ee78ccd",
+      "path": "src/xrpld/rpc/handlers/Subscribe.cpp",
+      "sha256": "769d0883e0d20f335eeb1cb3b3ba4423361e120704b64b4654c3f44b9f683af5",
+      "size": 14068
+    },
+    {
+      "api_blob_size": 3784,
+      "api_match": true,
+      "api_note": null,
+      "blob_sha1": "8a008185f5942a77f566386985dddfff1c4f6f61",
+      "path": "src/xrpld/rpc/handlers/ValidatorVotes.cpp",
+      "sha256": "6fd0e839ed1b1161d392a41b89a0c557f05dc54054b575121cccdbbb508dc693",
+      "size": 3784
+    }
+  ],
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "repo": "https://github.com/postfiatorg/postfiatd",
+  "total_bytes": 831053
+}
